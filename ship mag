@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jamal Cargo Express - Fast & Reliable Shipping</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">Jamal Cargo Express</a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#tracking">Track</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact" class="btn btn-primary">Get Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Your World, Delivered.</h1>
+            <p class="subtitle">Reliable, Fast, and Secure Shipping Solutions Globally.</p>
+            <form id="tracking-form" class="tracking-input">
+                <input type="text" placeholder="Enter Tracking Number..." required>
+                <button type="submit" class="btn btn-secondary">Track Shipment</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <h2>Our Core Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>Air Freight</h3>
+                    <p>Fastest delivery for time-sensitive cargo worldwide.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Ocean Shipping</h3>
+                    <p>Cost-effective solutions for large volume and heavy goods.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Ground Transport</h3>
+                    <p>Domestic and regional door-to-door delivery network.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Customs Clearance</h3>
+                    <p>Hassle-free customs brokerage and documentation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tracking" class="tracking section-padding">
+        <div class="container">
+            <h2>Instant Tracking</h2>
+            <p>Enter your tracking number below to see the latest status of your delivery.</p>
+            <form class="tracking-input">
+                <input type="text" placeholder="Enter Tracking Number (e.g., GCE12345678)" required>
+                <button type="submit" class="btn btn-secondary">Track</button>
+            </form>
+        </div>
+    </section>
+    
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2>Why Choose Jamal Cargo Express?</h2>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <h3>Global Network</h3>
+                    <p>Seamless connectivity to over 200 countries.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated customer service available around the clock.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Eco-Friendly</h3>
+                    <p>Commitment to sustainable and green logistics practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2>Ready to Ship?</h2>
+            <p>Get a personalized quote for your cargo today. Fast, free, and no obligation.</p>
+            <a href="mailto:oyefolujamaldeen123@gmail.com" class="btn btn-primary btn-large">Request a Quote Now</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Jamal Cargo Express. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Careers</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
